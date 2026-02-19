@@ -1,0 +1,54 @@
+:root {
+  --bg: #07080c;
+  --bg-soft: #0f1220;
+  --card: rgba(18, 22, 38, 0.72);
+  --text: #eceef8;
+  --muted: #b8bfd8;
+  --line: rgba(167, 187, 255, 0.22);
+  --accent: #9e7bff;
+  --accent-2: #42d7c7;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(1000px 600px at 80% -10%, rgba(158, 123, 255, 0.22), transparent 65%),
+    radial-gradient(800px 500px at -10% 15%, rgba(66, 215, 199, 0.14), transparent 60%),
+    var(--bg);
+}
+.page { max-width: 1080px; margin: 0 auto; padding: 32px 20px 72px; }
+.section { margin: 28px 0; }
+h1, h2, h3 { font-family: Cinzel, serif; line-height: 1.15; margin: 0 0 12px; }
+h1 { font-size: clamp(2rem, 6vw, 3.6rem); }
+h2 { font-size: clamp(1.4rem, 4vw, 2rem); }
+.lead { color: var(--muted); max-width: 760px; font-size: 1.08rem; }
+.eyebrow, .kicker { letter-spacing: .09em; font-size: .8rem; color: #d5cbff; text-transform: uppercase; }
+.muted { color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.card {
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(25, 31, 54, 0.6), var(--card));
+  border-radius: 16px;
+  padding: 18px;
+  backdrop-filter: blur(8px);
+}
+.heroCtas { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 14px; }
+.btn { padding: 12px 16px; border-radius: 999px; text-decoration: none; font-weight: 600; border: 1px solid var(--line); }
+.btn.primary { background: linear-gradient(90deg, var(--accent), #b697ff); color: #090a12; border-color: transparent; }
+.btn.ghost { color: var(--text); background: rgba(255,255,255,0.03); }
+.videoPlaceholder { margin-top: 12px; }
+ul { margin: 0; padding-left: 18px; color: var(--muted); }
+li { margin-bottom: 7px; }
+a { color: #8fdfff; }
+.embedStub { font-family: ui-monospace, monospace; background: #090d18; border: 1px dashed #2b3558; padding: 10px; border-radius: 8px; color: #9ca8d9; }
+.faqList { display: grid; gap: 10px; }
+summary { cursor: pointer; font-weight: 600; }
+.footer { text-align: center; color: #96a1ca; border-top: 1px solid var(--line); padding-top: 24px; }
+
+@media (max-width: 860px) {
+  .grid, .grid.three, .split { grid-template-columns: 1fr; }
+}
